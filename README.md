@@ -189,14 +189,3 @@ if __name__ == '__main__':
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Support
-
-For issues and questions:
-- Create an issue on GitHub
-- Check existing issues for solutions
-- Review the troubleshooting section above
-
----
-
-**Note**: This is the MongoDB version of the order processing system. For the SQL version, please check the separate repository.
